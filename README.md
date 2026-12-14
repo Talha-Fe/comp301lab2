@@ -1,7 +1,7 @@
 # COMP301 – gRPC Product Service Lab
 
 **Student:** Talha Demir
-**Student No:** <20241604053
+**Student No:** 20241604053
 **Course:** COMP301
 
 ## Build
